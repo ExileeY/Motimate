@@ -81,6 +81,12 @@ let ACCESSORY_ANCHORS: [AccessoryId: [PetId: AccessoryAnchor]] = [
             scale: 0.95,
             rotationDegrees: 0
         ),
+        .pin: AccessoryAnchor(
+            position: CGPoint(x: 90, y: 103),
+            scale: 0.98,
+            spread: 0.88,
+            rotationDegrees: 0
+        ),
     ],
     .threeDGlasses: [
         .mochi: AccessoryAnchor(
@@ -127,6 +133,12 @@ let ACCESSORY_ANCHORS: [AccessoryId: [PetId: AccessoryAnchor]] = [
             scale: 0.95,
             rotationDegrees: 0
         ),
+        .pin: AccessoryAnchor(
+            position: CGPoint(x: 90, y: 103),
+            scale: 0.98,
+            spread: 0.88,
+            rotationDegrees: 0
+        ),
     ],
     .heartShades: [
         .mochi: AccessoryAnchor(
@@ -171,6 +183,12 @@ let ACCESSORY_ANCHORS: [AccessoryId: [PetId: AccessoryAnchor]] = [
         .schnauzer: AccessoryAnchor(
             position: CGPoint(x: 90, y: 85),
             scale: 0.95,
+            rotationDegrees: 0
+        ),
+        .pin: AccessoryAnchor(
+            position: CGPoint(x: 90, y: 103),
+            scale: 0.98,
+            spread: 0.88,
             rotationDegrees: 0
         ),
     ],

@@ -8,9 +8,9 @@ final class PetRegistryTests: XCTestCase {
         }
     }
 
-    func testRegistryHasAllEightPets() {
-        XCTAssertEqual(PETS.count, 8)
-        XCTAssertEqual(PetId.allCases.count, 8)
+    func testRegistryHasAllNinePets() {
+        XCTAssertEqual(PETS.count, 9)
+        XCTAssertEqual(PetId.allCases.count, 9)
     }
 
     func testDefaultPetIsMochi() {
@@ -48,6 +48,7 @@ final class PetRegistryTests: XCTestCase {
             ("khinklear", khinklearMessages),
             ("tomato", tomatoMessages),
             ("schnauzer", schnauzerMessages),
+            ("pin", pinMessages),
         ]
         for (name, pool) in pools {
             XCTAssertEqual(pool[.energetic]?.count, 10, "\(name) energetic")

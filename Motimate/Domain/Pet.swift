@@ -9,6 +9,7 @@ enum PetId: String, CaseIterable {
     case khinklear
     case tomato
     case schnauzer
+    case pin
 }
 
 struct PetDefinition {
@@ -89,6 +90,15 @@ let PETS: [PetId: PetDefinition] = [
                 size: size)
         )},
         pickMessages: { pickMessages(schnauzerMessages) }
+    ),
+    .pin: PetDefinition(
+        name: "Pin",
+        body: { (mood, size) in AnyView(
+            PinBody(
+                mood: mood,
+                size: size)
+        )},
+        pickMessages: { pickMessages(pinMessages) }
     ),
 ]
 
