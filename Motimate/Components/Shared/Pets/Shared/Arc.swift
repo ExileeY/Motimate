@@ -7,9 +7,12 @@ struct Arc: View {
     let dy: CGFloat
     let d: String
     let color: Color
+    var lineWidth: CGFloat = 3
+    var opacity: Double = 1
 
     var body: some View {
         svgPath("M \(ox + dx) \(oy + dy) \(d)")
-            .stroke(color, style: StrokeStyle(lineWidth: 3, lineCap: .round))
+            .stroke(color, style: StrokeStyle(lineWidth: lineWidth, lineCap: .round))
+            .opacity(opacity)
     }
 }
